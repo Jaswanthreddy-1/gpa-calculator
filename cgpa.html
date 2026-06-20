@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>MRIIRS CGPA Calculator</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg">
+
+<div class="container">
+  <h2>MRIIRS CGPA Calculator</h2>
+
+  <label>Number of semesters completed:</label><br>
+  <input type="number" id="semCount" min="1">
+  <button onclick="createSemesterInputs()">Next</button>
+
+  <div id="semesters"></div>
+
+  <button onclick="calculateCGPA()">Calculate CGPA</button>
+
+  <h3 id="result"></h3>
+</div>
+
+<footer>© Jaswanth Reddy. All Rights Reserved.</footer>
+
+<script src="js/cgpa.js"></script>
+</body>
+</html>
